@@ -1,4 +1,4 @@
-# Secure Device Recovery and Mobile Security Lab
+# Endpoint and Mobile Device Security Lab
 
 This repository documents endpoint and mobile security labs focused on locating missing devices, testing mobile security tools, and reviewing IoT security concepts. The project emphasizes defensive recovery planning and safe testing environments.
 
